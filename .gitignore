@@ -5,7 +5,6 @@
 /storage/*.key
 /vendor
 /public/js/app.js
-.env
 .env.backup
 .phpunit.result.cache
 Homestead.json
@@ -14,3 +13,8 @@ npm-debug.log
 yarn-error.log
 reports/
 .idea
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
